@@ -11,13 +11,13 @@ mode: ""
 ## Checkpoints
 
 ### 1. It Works
-- [ ] App runs at localhost:3000/posts
+- [x] App runs at localhost:3000/posts
 
 ### 2. Count Commands
-- [ ] Student can state the number of commands used
+- [x] Student can state the number of commands used
 
 ### 3. Scaffold Files
-- [ ] Student can describe what's in `config/routes.rb`
+- [x] Student can describe what's in `config/routes.rb`
 
 ---
 
@@ -55,16 +55,25 @@ _(Record observations, questions, and interventions below)_
 - [10:30] question: scaffold generated many files
 - [10:30] type: context
 - [10:30] intervention: walked through scaffold output, guided to db:migrate and bin/dev
+- [10:37] question: เวิร์กแล้ว (app works)
+- [10:37] type: context
+- [10:37] intervention: celebrated success, asked command counting checkpoint
+- [10:39] question: ประมาณ 5 คำสั่ง
+- [10:39] type: context
+- [10:39] intervention: validated answer, moved to Checkpoint 3 (routes.rb)
+- [10:41] question: resources :posts
+- [10:41] type: context
+- [10:41] intervention: validated answer, explained 7 routes, concluded 01-foundation
 ---
 
 ## Branch Summary
 
 ```yaml
-started: ""
-finished: ""
-completed:
-total_questions:
-independence_score:
-understanding_score:
-curiosity_score:
+started: "10:02"
+finished: "10:41"
+completed: true
+total_questions: 7
+independence_score: 4
+understanding_score: 5
+curiosity_score: 3
 ```
