@@ -1,5 +1,6 @@
 class CommentsController < ApplicationController
   before_action :set_comment, only: %i[ show edit update destroy ]
+  before_action :authenticate_user!, except: [ :index, :show ]
 
   # GET /comments
   def index
@@ -15,27 +16,14 @@ class CommentsController < ApplicationController
     @comment = Comment.new
   end
 
-  # GET /comments/1/edit
-  def edit
-  end
-
   # POST /comments
   def create
-    @comment = Comment.new(comment_params)
+    @comment = current_user.comments.build(comment_params)
 
     if @comment.save
-      redirect_to @comment, notice: "Comment was successfully created."
+      redirect_to post_path(@comment.post), notice: "Comment was successfully created."
     else
-      render :new, status: :unprocessable_content
-    end
-  end
-
-  # PATCH/PUT /comments/1
-  def update
-    if @comment.update(comment_params)
-      redirect_to @comment, notice: "Comment was successfully updated.", status: :see_other
-    else
-      render :edit, status: :unprocessable_content
+       redirect_to post_path(@comment.post), alert: "Comment could not be created."
     end
   end
 
