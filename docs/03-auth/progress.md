@@ -43,11 +43,16 @@ mode: ""
 - [11:56] question: Checkpoint 1: Posts ถือ user_id ไว้, Checkpoint 2: โพสต์จะหายไปทั้งหมด
 - [11:56] type: context
 - [11:56] intervention: validate answers, explained dependent: :nullify alternative, instructed on locking down the controller logic
+- [12:03] question: It works! Where does current_user come from? Why bin/dev vs rails server?
+- [12:03] type: curiosity
+- [12:03] intervention: Explained Devise magic (current_user) and bin/dev (runs Tailwind watcher + Puma), delivered Aha Moment, concluded 03-auth.
 ### Branch Summary
-- started:
-- finished:
-- completed:
-- total_questions:
-- independence_score:
-- understanding_score:
-- curiosity_score:
+```yaml
+started: "11:20"
+finished: "12:03"
+completed: true
+total_questions: 6
+independence_score: 5
+understanding_score: 5
+curiosity_score: 5
+```
