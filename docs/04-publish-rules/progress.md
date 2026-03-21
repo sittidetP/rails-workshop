@@ -28,6 +28,9 @@ mode: ""
 
 ### Interaction Log
 
+- [13:31] question: Where to enforce business rules?
+- [13:31] type: check
+- [13:31] intervention: validated "Model", explained why (protects from all vectors), guided to add published boolean
 ### Branch Summary
 - started:
 - finished:
