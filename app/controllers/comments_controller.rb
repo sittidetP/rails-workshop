@@ -1,5 +1,5 @@
 class CommentsController < ApplicationController
-  before_action :set_comment, only: %i[ show edit update destroy ]
+  before_action :set_comment, only: %i[ show destroy ]
   before_action :authenticate_user!, except: [ :index, :show ]
 
   # GET /comments
