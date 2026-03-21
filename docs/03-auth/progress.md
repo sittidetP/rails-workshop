@@ -28,6 +28,9 @@ mode: ""
 - [11:28] question: ไหลลื่นดี แต่เผลอรัน rails g devise:views ไปแล้ว
 - [11:28] type: context
 - [11:28] intervention: reassured devise:views is fine, guided to devise User generation and migrate
+- [11:34] question: ActiveRecord::ConnectionNotEstablished on db:migrate
+- [11:34] type: why
+- [11:34] intervention: explained database.yml reset from branch switch, taught `git checkout branch -- file` trick to restore configuration
 ### Branch Summary
 - started:
 - finished:
