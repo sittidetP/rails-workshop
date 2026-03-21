@@ -52,6 +52,9 @@ _(Record observations, questions, and interventions below)_
 - [10:22] question: db successfully created
 - [10:22] type: context
 - [10:22] intervention: celebrated success and introduced scaffold command
+- [10:30] question: scaffold generated many files
+- [10:30] type: context
+- [10:30] intervention: walked through scaffold output, guided to db:migrate and bin/dev
 ---
 
 ## Branch Summary

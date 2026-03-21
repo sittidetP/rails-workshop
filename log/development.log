@@ -20,3 +20,39 @@ Processing by Rails::WelcomeController#index as HTML
 Completed 200 OK in 13ms (Views: 3.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
 
 
+Started GET "/posts" for ::1 at 2026-03-21 10:27:46 +0700
+  [1m[36mActiveRecord::SchemaMigration Load (1.5ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='OddlyHonest'*/[0m
+  
+ActionController::RoutingError (No route matches [GET] "/posts"):
+  
+Started GET "/favicon.ico" for ::1 at 2026-03-21 10:27:46 +0700
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+  [1m[35m (0.7ms)[0m  [1m[34mSELECT pg_try_advisory_lock(7551123765231835845) /*application='OddlyHonest'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (1.3ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='OddlyHonest'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (1.2ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='OddlyHonest'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Create (2.6ms)[0m  [1m[32mINSERT INTO "ar_internal_metadata" ("key", "value", "created_at", "updated_at") VALUES ('environment', 'development', '2026-03-21 03:31:48.590268', '2026-03-21 03:31:48.590270') RETURNING "key" /*application='OddlyHonest'*/[0m
+Migrating to CreatePosts (20260321032800)
+  [1m[36mTRANSACTION (0.5ms)[0m  [1m[35mBEGIN /*application='OddlyHonest'*/[0m
+  [1m[35m (7.0ms)[0m  [1m[35mCREATE TABLE "posts" ("id" bigserial primary key, "title" character varying, "body" text, "created_at" timestamp(6) NOT NULL, "updated_at" timestamp(6) NOT NULL) /*application='OddlyHonest'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.7ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20260321032800') RETURNING "version" /*application='OddlyHonest'*/[0m
+  [1m[36mTRANSACTION (0.7ms)[0m  [1m[35mCOMMIT /*application='OddlyHonest'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[34mSELECT pg_advisory_unlock(7551123765231835845) /*application='OddlyHonest'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.4ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='OddlyHonest'*/[0m
+  [1m[35mSQL (0.2ms)[0m  [1m[35mSET search_path TO public /*application='OddlyHonest'*/[0m
+  [1m[35mSQL (0.2ms)[0m  [1m[35mSET search_path TO "$user", public /*application='OddlyHonest'*/[0m
+  [1m[35mSQL (0.3ms)[0m  [1m[35mSET search_path TO public /*application='OddlyHonest'*/[0m
+  [1m[35mSQL (0.2ms)[0m  [1m[35mSET search_path TO "$user", public /*application='OddlyHonest'*/[0m
+Started GET "/posts" for ::1 at 2026-03-21 10:32:22 +0700
+  [1m[36mActiveRecord::SchemaMigration Load (1.2ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='OddlyHonest'*/[0m
+Processing by PostsController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering posts/index.html.erb within layouts/application
+  [1m[36mPost Exists? (0.5ms)[0m  [1m[34mSELECT 1 AS one FROM "posts" LIMIT 1 /*action='index',application='OddlyHonest',controller='posts'*/[0m
+  ↳ app/views/posts/index.html.erb:15
+  Rendered posts/index.html.erb within layouts/application (Duration: 37.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 42.4ms | GC: 0.0ms)
+Completed 200 OK in 71ms (Views: 29.4ms | ActiveRecord: 14.7ms (1 query, 0 cached) | GC: 0.0ms)
+
+
