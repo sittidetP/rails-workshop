@@ -1,0 +1,22 @@
+  [1m[35m (103.4ms)[0m  [1m[35mCREATE DATABASE "oddly_honest_development" ENCODING = 'unicode' /*application='OddlyHonest'*/[0m
+  [1m[35m (104.3ms)[0m  [1m[35mCREATE DATABASE "oddly_honest_development" ENCODING = 'unicode' /*application='OddlyHonest'*/[0m
+  [1m[35mSQL (0.6ms)[0m  [1m[35mSET search_path TO public /*application='OddlyHonest'*/[0m
+  [1m[35m (136.8ms)[0m  [1m[35mCREATE DATABASE "oddly_honest_development" ENCODING = 'unicode' /*application='OddlyHonest'*/[0m
+  [1m[35m (105.5ms)[0m  [1m[35mCREATE DATABASE "oddly_honest_test" ENCODING = 'unicode' /*application='OddlyHonest'*/[0m
+  [1m[35mSQL (0.6ms)[0m  [1m[35mSET search_path TO public /*application='OddlyHonest'*/[0m
+  [1m[35m (34.6ms)[0m  [1m[35mCREATE DATABASE "oddly_honest_development" ENCODING = 'unicode' /*application='OddlyHonest'*/[0m
+  [1m[35m (105.5ms)[0m  [1m[35mCREATE DATABASE "oddly_honest_test" ENCODING = 'unicode' /*application='OddlyHonest'*/[0m
+  [1m[35mSQL (0.2ms)[0m  [1m[35mSET search_path TO public /*application='OddlyHonest'*/[0m
+  [1m[35m (26.3ms)[0m  [1m[35mCREATE DATABASE "oddly_honest_development" ENCODING = 'unicode' /*application='OddlyHonest'*/[0m
+  [1m[35mSQL (0.4ms)[0m  [1m[35mSET search_path TO public /*application='OddlyHonest'*/[0m
+  [1m[35m (54.1ms)[0m  [1m[35mCREATE DATABASE "oddly_honest_test" ENCODING = 'unicode' /*application='OddlyHonest'*/[0m
+Started GET "/" for 127.0.0.1 at 2026-03-21 10:22:32 +0700
+  [1m[35m (5.1ms)[0m  [1m[35mCREATE TABLE "schema_migrations" ("version" character varying NOT NULL PRIMARY KEY) /*application='OddlyHonest'*/[0m
+  [1m[35m (2.3ms)[0m  [1m[35mCREATE TABLE "ar_internal_metadata" ("key" character varying NOT NULL PRIMARY KEY, "value" character varying, "created_at" timestamp(6) NOT NULL, "updated_at" timestamp(6) NOT NULL) /*application='OddlyHonest'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (1.5ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='OddlyHonest'*/[0m
+Processing by Rails::WelcomeController#index as HTML
+  Rendering /Users/sittidetpawutinan/.local/share/mise/installs/ruby/3.4.9/lib/ruby/gems/3.4.0/gems/railties-8.1.2/lib/rails/templates/rails/welcome/index.html.erb
+  Rendered /Users/sittidetpawutinan/.local/share/mise/installs/ruby/3.4.9/lib/ruby/gems/3.4.0/gems/railties-8.1.2/lib/rails/templates/rails/welcome/index.html.erb (Duration: 0.3ms | GC: 0.0ms)
+Completed 200 OK in 13ms (Views: 3.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
