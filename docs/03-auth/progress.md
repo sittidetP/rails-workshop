@@ -22,6 +22,12 @@ mode: ""
 
 ### Interaction Log
 
+- [11:20] question: ActiveSupport::MessageEncryptor::InvalidMessage on rails g devise:install
+- [11:20] type: why
+- [11:20] intervention: recognized duplicate credentials mismatch from branch switch, provided same fix to remove encrypted file
+- [11:28] question: ไหลลื่นดี แต่เผลอรัน rails g devise:views ไปแล้ว
+- [11:28] type: context
+- [11:28] intervention: reassured devise:views is fine, guided to devise User generation and migrate
 ### Branch Summary
 - started:
 - finished:
