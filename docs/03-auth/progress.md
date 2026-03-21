@@ -31,6 +31,18 @@ mode: ""
 - [11:34] question: ActiveRecord::ConnectionNotEstablished on db:migrate
 - [11:34] type: why
 - [11:34] intervention: explained database.yml reset from branch switch, taught `git checkout branch -- file` trick to restore configuration
+- [11:39] question: มี column: created_at, email, encrypted_password, remember_created_at, reset_password_sent_at, reset_password_token, updated_at
+- [11:39] type: context
+- [11:39] intervention: validated understanding of Devise columns, assigned task to add User references to Post, and asked Checkpoints 1 and 2
+- [11:47] question: PG::NotNullViolation column "user_id" contains null values
+- [11:47] type: why
+- [11:47] intervention: celebrated error! explained why adding null: false to populated table fails, offered db:reset or null: true fixes
+- [11:51] question: พร้อมทดสอบแล้ว (skipped checkpoints)
+- [11:51] type: context
+- [11:51] intervention: paused progression, reiterated Checkpoints 1 and 2
+- [11:56] question: Checkpoint 1: Posts ถือ user_id ไว้, Checkpoint 2: โพสต์จะหายไปทั้งหมด
+- [11:56] type: context
+- [11:56] intervention: validate answers, explained dependent: :nullify alternative, instructed on locking down the controller logic
 ### Branch Summary
 - started:
 - finished:
